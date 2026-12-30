@@ -2,6 +2,7 @@
 package com.uchicom.sqlv.ui.window;
 
 import com.uchicom.sqlv.db.Context;
+import com.uchicom.sqlv.db.DatabaseConfig;
 import com.uchicom.sqlv.db.SqlExecutor;
 import com.uchicom.sqlv.db.Table;
 import java.awt.BorderLayout;
@@ -40,7 +41,7 @@ public class SqlViewer extends JFrame {
   JSplitPane splitPane;
 
   public SqlViewer() {
-    super("SqlViewer");
+    super("SqlViewer - " + DatabaseConfig.displayName());
     initComponent();
   }
 

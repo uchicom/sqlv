@@ -1,6 +1,11 @@
 # sqlv
 Sql Database viewer
 
+ウィンドウのタイトルには、接続を開始する前から接続先が表示されます。
+同じデータベース名の環境を区別するには、DB 設定ファイルに `poolName=開発環境` のように表示名を設定します。
+指定がなければ `dataSource.databaseName`、`catalog`、H2 または jTDS の JDBC URL から取得したデータベース名の順に使用します。
+名前を取得できない場合は設定ファイル名を表示します。
+
 ## mvn
 ### start viewer.
 ```

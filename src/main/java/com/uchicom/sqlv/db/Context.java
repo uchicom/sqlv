@@ -27,11 +27,7 @@ public class Context {
   private Context() {
     try {
       // Hikari設定
-      dbProperties =
-          ResourceUtil.createProperties(
-              new File(
-                  System.getProperty("com.uchicom.sqlv.db", "src/main/resources/db.properties")),
-              "UTF-8");
+      dbProperties = DatabaseConfig.properties();
       // ssh設定
       var sshConfigFile =
           new File(System.getProperty("com.uchicom.sqlv.ssh", "src/main/resources/ssh.properties"));
